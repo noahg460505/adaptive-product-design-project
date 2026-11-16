@@ -30,3 +30,7 @@ I got a bit more of the section B done, still don't have as much as I'd like tho
 
 ## Week 6
 ### Day 7 - 2026-11-10
+Continued working on section B.
+
+### Day 8 - 2026-11-13
+I had a meeting for my Eagle Project and missed class.
