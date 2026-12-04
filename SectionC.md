@@ -3,5 +3,4 @@
 
 ![Option 1](./Images/2026-12-4-CriterionC1.jpg)
 ![Option 2](./Images/2026-12-4-CriterionC2.jpg)
-![Option 3](./Images/2026-12-4-CriterionC3.jpg)
-![Option 4](./Images/2026-12-4-CriterionC4.jpg)
+![Option 3](./Images/2026-12-4-CriterionC4.jpg)
