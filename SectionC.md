@@ -15,13 +15,13 @@
 ![Option 2](./Images/2026-12-4-CriterionC2.jpg)  
 | Category                  | Specification     | Evaluation      |
 |---------------------------|-------------------|-----------------|
-| Functionality             | The scissors should function as they are a pair of standard scissors for someone not missing digits | 
-| Materials                 | The handles should be constructed of durable plastic |
-| Materials                 | The blades should be made of stainless steel | 
-| Size                      | The size of the scissors should be relatively similar to a normal pair of scissors, and they should be comfortable to hold, not clunky or to big. |
-| Target Audience           | People who are missing their thumb and digit one, approximately 17-40, at least 50% of body types represented |
-| Quality                   | The scissors should be sharp enough to cut through a variety of different materials with little to no difficulty, including fabric and paper.  | 
-| Quality                   | The handle of the scissors should be solidly held on to the metal blades, with no slipping or disconnecting | 
+| Functionality             | The scissors should function as they are a pair of standard scissors for someone not missing digits | This design of scissors is majorly different to a standard pair of scissors, but they should function with the same cutting power. An issue may be the level of dexterity one gets with these, as they are attached to the wrist and not very positional |
+| Materials                 | The handles should be constructed of durable plastic | The main rigid portion of the handle in this design is made from plastic, but the strap would be constructed of some sort of nylon or polyester flat strap material, with Velcro to hold them together. |
+| Materials                 | The blades should be made of stainless steel | The blades in this design should be the existing blades from a standard pair of scissors. |
+| Size                      | The size of the scissors should be relatively similar to a normal pair of scissors, and they should be comfortable to hold, not clunky or to big. | These scissors should be comfortable to hold / wear, as it is a wrist strap much like a watch band, and a standard large hole for digits one through three, however the size is considerably larger than the form factor of a standard pair of scissors. |
+| Target Audience           | People who are missing their thumb and digit one, approximately 17-40, at least 50% of body types represented | The main issue with representing a larger spread of the population with this design is a comfortable position on ones wrist, in relation to a comfortable position of ones fingers to properly and comfortably articulate the blades. To properly evaluate this criterion, a cad model and prototype of this design would have to be constructed. |
+| Quality                   | The scissors should be sharp enough to cut through a variety of different materials with little to no difficulty, including fabric and paper.  | Because the blades of these scissors are the blades from a set of standard scissors, they should function the same. |
+| Quality                   | The handle of the scissors should be solidly held on to the metal blades, with no slipping or disconnecting | The connection from the handle to the blades, despite the awkward angle and shape, should be the same as our reference pair of scissors, as they are the same blades, and the material for the handle is the same as well. |
 
 ![Option 3](./Images/2026-12-4-CriterionC4.jpg)  
 ![Option 4](./Images/2026-12-4-CriterionC5.jpg)  
