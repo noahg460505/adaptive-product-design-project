@@ -11,6 +11,8 @@
 | Target Audience           | People who are missing their thumb and digit one, approximately 17-40, at least 50% of body types represented | To evaluate this specification more closely, a cad model of this design would need to be constructed. As it stands, this design would accommodate for everyone a standard sized pair of scissors represents. |
 | Quality                   | The scissors should be sharp enough to cut through a variety of different materials with little to no difficulty, including fabric and paper.  | This specification is to be determined if we prototype this design. |
 | Quality                   | The handle of the scissors should be solidly held on to the metal blades, with no slipping or disconnecting | The handles should attach in the same way as a standard pair of scissors per this design. |
+
+
 ![Option 2](./Images/2026-12-4-CriterionC2.jpg)  
 ![Option 3](./Images/2026-12-4-CriterionC4.jpg)  
 ![Option 4](./Images/2026-12-4-CriterionC5.jpg)  
