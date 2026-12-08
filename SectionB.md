@@ -2,17 +2,16 @@
 *Explain the specific problem and establish 6–8 measurable design specifications justified by your findings.*
 
 ## Problem Statement
-### Steve Jarenson needs a way to hold a pair of scissors where he can reliably articulate the scissors so he can 
-      
-## Design Specifications
+To use a pair of scissors, it is required for you to have a thumb, to hold the scissors and separate the blades; and digit one (index finger) for support and added strength. Because of this, people who are missing their thumb and index finger on their dominant hand have difficulty holding and operating a pair of scissors, causing discomfort, and difficulty having a good hold on the scissors. No existing pair of scissors accommodate for these missing fingers: most, if not all, pairs of scissors require the thumb. There is a need to design a pair of scissors, or redesign an existing pair, to make it so people who are missing those digits can: hold the scissors easily; reliably and safely articulate the blades with little to no difficulty; and to be able to cut a variety of materials with the scissors. The cost of the scissors should be kept low, the overall size of the scissors should be close to the same as a normal pair, the scissor grips should be ergonomic and comfortable to hold, and the scissors should stay durable and sharp over a long period of time.
    
-  
+## Design Specifications
+
 | Category                  | Specification                             | Justification                | Priority  | Essential/Desirable  | Measurement for Success          |
 |---------------------------|-------------------------------------------|------------------------------|-----------|----------------------|----------------------------------|
-| Aesthetics                |                                           |                              |           |                      |                                  |
-| Functionality             |                                           |                              |           |                      |                                  |
-| Materials                 |                                           |                              |           |                      |                                  |
-| Size                      |                                           |                              |           |                      |                                  |
-| Target Audience           |                                           |                              |           |                      |                                  |
-| Quality                   |                                           |                              |           |                      |                                  |
-| Production                |                                           |                              |           |                      |                                  |
+| Functionality             |  The scissors should function as they are a pair of standard scissors for someone not missing digits   |  To ensure scissors are accessible, they should be able to do everything a normal pair of scissors in a normal hand can do. |  1  | Desirable | Compare the ease of use of the accessible scissors with the ease of use with a normal pair of scissors. |
+| Materials                 | The handles should be constructed of durable plastic |Plastic is cheap and durable, and easy to mold into whatever ergonomic shape we want. |  3  |  Essential  |  What material are the handles made of? |
+| Materials                 | The blades should be made of stainless steel |  Stainless steel is a good material for durability and sharpness  |  2 | Essential  |  What material are the blades made out of?  |
+| Size                      | The size of the scissors should be relatively similar to a normal pair of scissors, and they should be comfortable to hold, not clunky or to big. | For a pair of scissors to be fully functional, they should not be bulky or cumbersome to |2 | Desirable | Compare to a range of different existing scissors, testing size, weight, etc. |
+| Target Audience           | People who are missing their thumb and digit one, approximately 17-40, at least 50% of body types represented |  We want our scissors to be accessible for as many people as possible with this disability |  1  | Essential  | Compare different hand sizes in a range of demographics and ensure the scissors fit all of them.  |
+| Quality                   | The scissors should be sharp enough to cut through a variety of different materials with little to no difficulty, including fabric and paper.  | For a pair of scissors to be useful, they need to be able to cut materials with ease. | 1  |  Essential   |  Test the scissors with a variety of materials, and figure out the grip strength used to cut paper, fabric, and some harder materials. Compare this grip strength with the assumed grip strength for someone missing their thumb and index finger.|
+| Quality                | The handle of the scissors should be solidly held on to the metal blades, with no slipping or disconnecting   |  For a pair of scissors to be safe, reliable, and useful for a long time, they shouldn't fall apart. This is only desirable, however, because the scissors can still function even if the handle is unstable. |  3   | Desirable  | Test the scissors over a long period of time, pull on the handle, etc. and make sure they don't fall off.  |
