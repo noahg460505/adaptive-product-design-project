@@ -12,6 +12,8 @@
 | Quality                   | The scissors should be sharp enough to cut through a variety of different materials with little to no difficulty, including fabric and paper.  | This specification is to be determined if we prototype this design. |
 | Quality                   | The handle of the scissors should be solidly held on to the metal blades, with no slipping or disconnecting | The handles should attach in the same way as a standard pair of scissors per this design. |
 
+------
+
 ![Option 2](./Images/2026-12-4-CriterionC2.jpg)  
 | Category                  | Specification     | Evaluation      |
 |---------------------------|-------------------|-----------------|
@@ -22,6 +24,8 @@
 | Target Audience           | People who are missing their thumb and digit one, approximately 17-40, at least 50% of body types represented | The main issue with representing a larger spread of the population with this design is a comfortable position on ones wrist, in relation to a comfortable position of ones fingers to properly and comfortably articulate the blades. To properly evaluate this criterion, a cad model and prototype of this design would have to be constructed. |
 | Quality                   | The scissors should be sharp enough to cut through a variety of different materials with little to no difficulty, including fabric and paper.  | Because the blades of these scissors are the blades from a set of standard scissors, they should function the same. |
 | Quality                   | The handle of the scissors should be solidly held on to the metal blades, with no slipping or disconnecting | The connection from the handle to the blades, despite the awkward angle and shape, should be the same as our reference pair of scissors, as they are the same blades, and the material for the handle is the same as well. |
+
+------
 
 ![Option 3](./Images/2026-12-4-CriterionC4.jpg)  
 | Category                  | Specification     | Evaluation      |
@@ -34,5 +38,28 @@
 | Quality                   | The scissors should be sharp enough to cut through a variety of different materials with little to no difficulty, including fabric and paper.  | Because the blades are the same blades from a standard pair of scissors, they should not cut any differently, however to fully test this specification, a prototype would have to be constructed.
 | Quality                   | The handle of the scissors should be solidly held on to the metal blades, with no slipping or disconnecting | The connection between the handle and the blades should be the same as on a standard pair of scissors, as the blades are the same, and the material of the handles are the same. |
 
+------
+
 ![Option 4](./Images/2026-12-4-CriterionC5.jpg)  
+| Category                  | Specification     | Evaluation      |
+|---------------------------|-------------------|-----------------|
+| Functionality             | The scissors should function as they are a pair of standard scissors for someone not missing digits | These are very similar to standard scissors, even in the actuation method. Effectively just scissors with a different grip. | 
+| Materials                 | The handles should be constructed of durable plastic | The handles of this design should be constructed of the same material as a standard pair of scissors, plastic with a rubberized coating. |
+| Materials                 | The blades should be made of stainless steel | This design uses normal, steel scissor blades |
+| Size                      | The size of the scissors should be relatively similar to a normal pair of scissors, and they should be comfortable to hold, not clunky or to big. | These scissors are almost the exact same form factor as regular scissors. |
+| Target Audience           | People who are missing their thumb and digit one, approximately 17-40, at least 50% of body types represented | The straps allow for adjustment of the palm and back-of-hand pads, allowing it to work with a wide variety of users. This design possibly wouldn't work with someone who has too short of fingers to adequately actuate the blades. |
+| Quality                   | The scissors should be sharp enough to cut through a variety of different materials with little to no difficulty, including fabric and paper.  | Because the blades are the same blades from a standard pair of scissors, they should not cut any differently, however to fully test this specification, a prototype would have to be constructed.
+| Quality                   | The handle of the scissors should be solidly held on to the metal blades, with no slipping or disconnecting | The connection between the handle and the blades should be the same as on a standard pair of scissors, as the blades are the same, and the material of the handles are the same. |
+
+------
+
 ![Option 5](./Images/2026-12-4-CriterionC6.jpg)  
+| Category                  | Specification     | Evaluation      |
+|---------------------------|-------------------|-----------------|
+| Functionality             | The scissors should function as they are a pair of standard scissors for someone not missing digits | These scissors should function the same as a standard pair of scissors, despite the action to articulate the blades being different. | 
+| Materials                 | The handles should be constructed of durable plastic | The rings and the "handle" parts of the blade (the bars prior to the blade beginning at the finger tip) would all be made of the same material as a normal pair of scissors. |
+| Materials                 | The blades should be made of stainless steel | This scissors would have rather short blades, but they would still be stainless steel, like a normal pair of scissors. |
+| Size                      | The size of the scissors should be relatively similar to a normal pair of scissors, and they should be comfortable to hold, not clunky or to big. | This design is very small and compact, even smaller than a normal pair of scissors. It may be a bit uncomfortable and clunky to use, however. |
+| Target Audience           | People who are missing their thumb and digit one, approximately 17-40, at least 50% of body types represented | The rings may drastically limit the number of users this design works for, as ring sizing varies significantly between individuals. |
+| Quality                   | The scissors should be sharp enough to cut through a variety of different materials with little to no difficulty, including fabric and paper.  | The steel could be sharp enough,  but the lack of leverage on this design may make it challenging to cut between some materials. |
+| Quality                   | The handle of the scissors should be solidly held on to the metal blades, with no slipping or disconnecting | These use a rather unique way of attaching each side of the scissors together and the small blades themselves to the handle, quite dissimilar to regular scissors. To get a conclusive evaluation of this specification we would need a prototype. |  
