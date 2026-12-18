@@ -12,6 +12,13 @@
 | Quality                   | The scissors should be sharp enough to cut through a variety of different materials with little to no difficulty, including fabric and paper.  | This specification is to be determined if we prototype this design. |
 | Quality                   | The handle of the scissors should be solidly held on to the metal blades, with no slipping or disconnecting | The handles should attach in the same way as a standard pair of scissors per this design. |
 
+| Pros | Cons |
+|------|------|
+| This design is close to a standard pair of scissors, therefore making it easy to prototype and design | This design uses a part of your inner hand that is not commonly used, which has the possibility to bring discomfort.
+| This design should have as much torque if not more than a standard pair of scissors due to the amount of leverage given. |
+
+5/5 total score. Easy to manufacture, easy to use.
+
 ------
 
 ![Option 2](./Images/2026-12-4-CriterionC2.jpg)  
@@ -24,6 +31,16 @@
 | Target Audience           | People who are missing their thumb and digit one, approximately 17-40, at least 50% of body types represented | The main issue with representing a larger spread of the population with this design is a comfortable position on ones wrist, in relation to a comfortable position of ones fingers to properly and comfortably articulate the blades. To properly evaluate this criterion, a cad model and prototype of this design would have to be constructed. |
 | Quality                   | The scissors should be sharp enough to cut through a variety of different materials with little to no difficulty, including fabric and paper.  | Because the blades of these scissors are the blades from a set of standard scissors, they should function the same. |
 | Quality                   | The handle of the scissors should be solidly held on to the metal blades, with no slipping or disconnecting | The connection from the handle to the blades, despite the awkward angle and shape, should be the same as our reference pair of scissors, as they are the same blades, and the material for the handle is the same as well. |
+
+| Pros | Cons |
+|------|------|
+| Gives the user good grip and control  |  Would be a learning curve to learn how to use |
+| Comfortable hand position for cutting | Hard to manufacture - many different materials and shapes |
+|    | Possibly not enough torque for thick materials due to slack straps |
+|    | A process to remove and put back on |
+
+1/5 total score. Hard to put on, learning curve to use.
+
 
 ------
 
@@ -38,6 +55,14 @@
 | Quality                   | The scissors should be sharp enough to cut through a variety of different materials with little to no difficulty, including fabric and paper.  | Because the blades are the same blades from a standard pair of scissors, they should not cut any differently, however to fully test this specification, a prototype would have to be constructed.
 | Quality                   | The handle of the scissors should be solidly held on to the metal blades, with no slipping or disconnecting | The connection between the handle and the blades should be the same as on a standard pair of scissors, as the blades are the same, and the material of the handles are the same. |
 
+| Pros | Cons |
+|------|------|
+| Easy to use | Needs a table to operate properly (MAJOR DISADVANTAGE) |
+| Good torque with the pressure from the table | 
+| Relatively easy to manufacture
+
+4/5 total score. Easy to manufacture, but needing a table is a major disadvantage.
+
 ------
 
 ![Option 4](./Images/2026-12-4-CriterionC5.jpg)  
@@ -51,6 +76,14 @@
 | Quality                   | The scissors should be sharp enough to cut through a variety of different materials with little to no difficulty, including fabric and paper.  | Because the blades are the same blades from a standard pair of scissors, they should not cut any differently, however to fully test this specification, a prototype would have to be constructed.
 | Quality                   | The handle of the scissors should be solidly held on to the metal blades, with no slipping or disconnecting | The connection between the handle and the blades should be the same as on a standard pair of scissors, as the blades are the same, and the material of the handles are the same. |
 
+| Pros | Cons |
+|------|------|
+| Relatively easy to use and good grip |  Difficult to remove and put back on  |
+|      |  May not have a full range of articulation due to mounting being more towards the center of the palm |
+|      |  Much larger than a standard pair of scissors |
+
+2/5 total score. Hard to put on, decently easy to use.
+
 ------
 
 ![Option 5](./Images/2026-12-4-CriterionC6.jpg)  
@@ -63,6 +96,14 @@
 | Target Audience           | People who are missing their thumb and digit one, approximately 17-40, at least 50% of body types represented | The rings may drastically limit the number of users this design works for, as ring sizing varies significantly between individuals. |
 | Quality                   | The scissors should be sharp enough to cut through a variety of different materials with little to no difficulty, including fabric and paper.  | The steel could be sharp enough,  but the lack of leverage on this design may make it challenging to cut between some materials. |
 | Quality                   | The handle of the scissors should be solidly held on to the metal blades, with no slipping or disconnecting | These use a rather unique way of attaching each side of the scissors together and the small blades themselves to the handle, quite dissimilar to regular scissors. To get a conclusive evaluation of this specification we would need a prototype. |  
+
+| Pros | Cons |
+|------|------|
+| Small, light, easy to carry |  Learning curve to operate |
+|      | Possibly not enough torque to cut thicker materials due to weak fingers |
+|      | Relatively difficult to pick up and attach |
+
+3/5 total score. Fun and unique but not inherently practical.
   
 ------
 # Design Choice
