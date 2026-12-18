@@ -63,3 +63,7 @@
 | Target Audience           | People who are missing their thumb and digit one, approximately 17-40, at least 50% of body types represented | The rings may drastically limit the number of users this design works for, as ring sizing varies significantly between individuals. |
 | Quality                   | The scissors should be sharp enough to cut through a variety of different materials with little to no difficulty, including fabric and paper.  | The steel could be sharp enough,  but the lack of leverage on this design may make it challenging to cut between some materials. |
 | Quality                   | The handle of the scissors should be solidly held on to the metal blades, with no slipping or disconnecting | These use a rather unique way of attaching each side of the scissors together and the small blades themselves to the handle, quite dissimilar to regular scissors. To get a conclusive evaluation of this specification we would need a prototype. |  
+  
+------
+# Design Choice
+We decided to pick option 1, as it is the most similar to a normal pair of scissors and thus the easiest to prototype and design. To confirm this choice, we simply got a pair of scissors and cut the back half of the thumb hole off using an ultrasonic knife, which we then sanded smooth using a dremel and fine grit sandpaper.
