@@ -64,3 +64,10 @@ APAO presentation day.
 ## Week 10  
 ### Day 12 - 2026-12-14
 Today we worked more on [Section C](../SectionC.md). 
+
+### Day 13 - 2026-12-16
+Today we made a quick prototype to see if option 1 is the option we want to develop further.  
+![Option 1 photo](../Images/2026-12-18-Prototype1-1.jpg)
+
+### Day 14 - 2026-12-18
+Today we added our choice to [Section C](../SectionC.md) as well as added pros and cons to Secton C.
