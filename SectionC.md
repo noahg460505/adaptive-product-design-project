@@ -67,3 +67,8 @@
 ------
 # Design Choice
 We decided to pick option 1, as it is the most similar to a normal pair of scissors and thus the easiest to prototype and design. To confirm this choice, we simply got a pair of scissors and cut the back half of the thumb hole off using an ultrasonic knife, which we then sanded smooth using a dremel and fine grit sandpaper.
+
+![Prototype Photo 1](./Images/2026-12-18-Prototype1-1.jpg)  
+![Prototype Photo 2](./Images/2026-12-18-Prototype1-2.jpg)  
+![Prototype Photo 3](./Images/2026-12-18-Prototype1-3.jpg)  
+![Prototype Photo 4](./Images/2026-12-18-Prototype1-4.jpg)  
